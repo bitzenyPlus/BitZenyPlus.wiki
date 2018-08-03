@@ -18,14 +18,15 @@ $ sudo update-alternatives --config x86_64-w64-mingw32-g++ ( <=== select 'x86_64
 $ cd ~
 
 $ git clone https://github.com/bitcoin/bitcoin.git
+$ cd bitcoin
 $ git checkout v0.16.1
 
 $ cd ~
 
 $ git clone https://github.com/cryptozeny/bitzeny.git
+$ cd bitzeny
 $ git checkout yespower-0.5
 
-$ cd bitzeny
 $ rm -rf depends ( <=== delete bitzeny's depends directory)
 $ cp -a ../bitcoin/depends . ( <=== replace from bitzeny's to bitcoin's )
 ```
