@@ -2,8 +2,7 @@
 
 ```
 $ sudo apt install build-essential libtool autotools-dev automake pkg-config bsdmainutils curl git g++-mingw-w64-x86-64
-$ sudo update-alternatives --config x86_64-w64-mingw32-g++
-(select 'x86_64-w64-mingw32-g++-posix')
+$ sudo update-alternatives --set x86_64-w64-mingw32-g++ /usr/bin/x86_64-w64-mingw32-g++-posix
 ```
 
 # Cross-Build
