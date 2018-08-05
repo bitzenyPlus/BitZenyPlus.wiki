@@ -6,9 +6,7 @@ $ sudo update-locale LANG=ja_JP.UTF-8
 
 $ sudo apt update
 $ sudo apt upgrade
-$ sudo apt install build-essential libtool autotools-dev automake pkg-config bsdmainutils
-$ sudo apt install curl git
-$ sudo apt install g++-mingw-w64-x86-64
+$ sudo apt install build-essential libtool autotools-dev automake pkg-config bsdmainutils curl git g++-mingw-w64-x86-64
 $ sudo update-alternatives --config x86_64-w64-mingw32-g++ ( <=== select 'x86_64-w64-mingw32-g++-posix')
 ```
 
