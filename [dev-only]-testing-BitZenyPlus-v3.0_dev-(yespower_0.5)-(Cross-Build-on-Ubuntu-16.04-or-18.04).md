@@ -10,11 +10,9 @@ $ sudo update-alternatives --set x86_64-w64-mingw32-g++ /usr/bin/x86_64-w64-ming
 ```
 $ git clone -b feature/yespower-0.5 https://github.com/bitzenyPlus/BitZenyPlus.git
 $ cd BitZenyPlus/depends
-$ make HOST=x86_64-w64-mingw32 -j2
-('-j2' : 2 core cpu)
+$ make HOST=x86_64-w64-mingw32 -j`cat /proc/cpuinfo | grep -P ^processor | wc -l`
 $ cd ..
 $ ./autogen.sh
 $ CONFIG_SITE=$PWD/depends/x86_64-w64-mingw32/share/config.site ./configure
-$ make -j2
-('-j2' : 2 core cpu)
+$ make -j`cat /proc/cpuinfo | grep -P ^processor | wc -l`
 ```
