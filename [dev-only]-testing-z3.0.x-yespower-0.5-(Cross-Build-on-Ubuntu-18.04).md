@@ -12,14 +12,14 @@ $ sudo apt install g++-mingw-w64-x86-64
 $ sudo update-alternatives --config x86_64-w64-mingw32-g++ ( <=== select 'x86_64-w64-mingw32-g++-posix')
 ```
 
-# Replace `depends` directory (use bitcoin v0.16.1 instead)
+# Replace `depends` directory (use bitcoin v0.16.2 instead)
 
 ```
 $ cd ~
 
 $ git clone https://github.com/bitcoin/bitcoin.git
 $ cd bitcoin
-$ git checkout v0.16.1
+$ git checkout v0.16.2
 
 $ cd ~
 
