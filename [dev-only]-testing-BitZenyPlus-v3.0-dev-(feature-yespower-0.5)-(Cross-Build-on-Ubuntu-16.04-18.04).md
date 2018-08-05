@@ -15,10 +15,10 @@ $ sudo update-alternatives --config x86_64-w64-mingw32-g++ ( <=== select 'x86_64
 # Cross-Build
 
 ```
-$ git clone https://github.com/cryptozeny/bitzeny.git
+$ git clone https://github.com/bitzenyPlus/BitZenyPlus.git
 
-$ cd bitzeny
-$ git checkout yespower-0.5
+$ cd BitZenyPlus
+$ git checkout feature/yespower-0.5
 
 $ cd depends
 $ make HOST=x86_64-w64-mingw32 -j2 ( <=== '-j2' : 2 core cpu)
