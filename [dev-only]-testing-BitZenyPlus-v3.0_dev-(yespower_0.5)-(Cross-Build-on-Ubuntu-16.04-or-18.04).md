@@ -10,9 +10,9 @@ $ sudo update-alternatives --set x86_64-w64-mingw32-g++ /usr/bin/x86_64-w64-ming
 ```
 $ git clone -b v3.0-dev https://github.com/bitzenyPlus/BitZenyPlus.git
 $ cd BitZenyPlus/depends
-$ make HOST=x86_64-w64-mingw32 -j`cat /proc/cpuinfo | grep -P ^processor | wc -l`
+$ make HOST=x86_64-w64-mingw32 -j$(grep -c ^processor /proc/cpuinfo)
 $ cd ..
 $ ./autogen.sh
 $ CONFIG_SITE=$PWD/depends/x86_64-w64-mingw32/share/config.site ./configure
-$ make -j`cat /proc/cpuinfo | grep -P ^processor | wc -l`
+$ make -j$(grep -c ^processor /proc/cpuinfo)
 ```
