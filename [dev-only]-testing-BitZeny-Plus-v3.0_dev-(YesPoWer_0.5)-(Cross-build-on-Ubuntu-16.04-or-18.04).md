@@ -15,4 +15,5 @@ $ cd ..
 $ ./autogen.sh
 $ CONFIG_SITE=$PWD/depends/x86_64-w64-mingw32/share/config.site ./configure
 $ make -j$(grep -c ^processor /proc/cpuinfo)
+$ find src -name "*.exe" -exec x86_64-w64-mingw32-strip {} +
 ```
