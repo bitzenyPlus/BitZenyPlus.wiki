@@ -8,7 +8,7 @@ $ sudo update-alternatives --set x86_64-w64-mingw32-g++ /usr/bin/x86_64-w64-ming
 # Cross-Build
 
 ```
-$ git clone -b feature/yespower-0.5 https://github.com/bitzenyPlus/BitZenyPlus.git
+$ git clone -b v3.0-dev https://github.com/bitzenyPlus/BitZenyPlus.git
 $ cd BitZenyPlus/depends
 $ make HOST=x86_64-w64-mingw32 -j`cat /proc/cpuinfo | grep -P ^processor | wc -l`
 $ cd ..
