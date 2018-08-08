@@ -11,6 +11,11 @@ https://github.com/bitzenyPlus/BitZenyPlus/issues/11#issuecomment-410516774
 
 と決まりました。
 
+参考：
+* http://www.atmarkit.co.jp/ait/articles/1311/18/news017.html
+* https://qiita.com/KosukeSone/items/514dd24828b485c69a05
+* https://nvie.com/posts/a-successful-git-branching-model/
+
 # デフォルトブランチを現在`z2.0.x`にしてある理由
 
 **一般ユーザーがGitHubにやってきて開発中のソースをビルドして使われたら困るので、デフォルトは最終リリース版のソースを指すようにしたい**
