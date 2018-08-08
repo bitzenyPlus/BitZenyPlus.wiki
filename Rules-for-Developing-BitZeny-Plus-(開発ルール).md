@@ -2,7 +2,7 @@
 
 https://github.com/bitzenyPlus/BitZenyPlus/issues/11#issuecomment-410516774
 
-Discord上での話し合いの結果、
+[Discord](https://discord.gg/xmWd3yy)上での話し合いの結果、
 
 * `v3.0-dev` ... developブランチ
 * `v3.0-rel` ... releaseブランチ(リリース準備開始とともに作成、リリース完了後に削除)
