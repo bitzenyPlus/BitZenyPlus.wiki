@@ -1,3 +1,6 @@
+# 警告:この文書は有効ではありません。 アップデートが必要です。
+# Warning: This document is outdated. Update is required.
+
 ## Installing BitZeny `z3.0.x-yespower0.5` on Ubuntu 16.04 Server
 
 #### Adding Bitcoin Repo to install `libdb4.8-dev` and `libdb4.8++-dev`
