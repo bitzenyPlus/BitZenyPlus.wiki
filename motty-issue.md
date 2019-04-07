@@ -29,3 +29,15 @@ hashdbが深刻な問題ではないと思います。 しかし,motty氏が弱�
  - 3. reindexされない場合、ブロックチェーン全体を再ダウンロード。(3日以上所要)あるいは`bootstrap`
 https://github.com/BitZenyChains/BootStrap/blob/master/releases.ja.md
  - 4. bitzenydをrestartする。
+
+-----
+
+### この影響の他のコイン一覧
+
+#### 影響を受ける: 
+ - Yenten
+ - Jagaricoin
+ - Bellcoin
+#### 未確認:
+ - WAVI
+ - BSTY
