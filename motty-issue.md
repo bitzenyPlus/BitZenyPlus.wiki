@@ -41,4 +41,3 @@ https://github.com/BitZenyChains/BootStrap/blob/master/releases.ja.md
  - BSTY
  - Cryply
  - Jagaricoin
- - Yenten https://github.com/conan-equal-newone/yenten/blob/master/src/hashdb.cpp 
