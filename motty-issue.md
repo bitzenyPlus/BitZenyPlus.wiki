@@ -35,10 +35,10 @@ https://github.com/BitZenyChains/BootStrap/blob/master/releases.ja.md
 ### この影響の他のコイン一覧
 
 #### 影響を受ける:
- - Yenten https://github.com/conan-equal-newone/yenten/blob/master/src/hashdb.cpp 
  - Bellcoin https://github.com/bellcoin-org/bellcoin/blob/master/src/hashdb.cpp
 #### 未確認:
  - WAVI
  - BSTY
  - Cryply
  - Jagaricoin
+ - Yenten https://github.com/conan-equal-newone/yenten/blob/master/src/hashdb.cpp 
