@@ -35,10 +35,10 @@ https://github.com/BitZenyChains/BootStrap/blob/master/releases.ja.md
 ### この影響の他のコイン一覧
 
 #### 影響を受ける: 
- - Yenten
  - Jagaricoin
  - Bellcoin
 #### 未確認:
  - WAVI
  - BSTY
  - Cryply
+ - Yenten
