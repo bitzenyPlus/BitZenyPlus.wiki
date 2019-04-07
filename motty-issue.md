@@ -39,4 +39,4 @@ https://github.com/BitZenyChains/BootStrap/blob/master/releases.ja.md
  - WAVI https://github.com/wavidev-the-man/wavi/blob/master/src/hashdb.cpp
  - Bellcoin https://github.com/bellcoin-org/bellcoin/blob/master/src/hashdb.cpp
 #### 未確認:
- - YTN(OLD) https://github.com/conan-equal-newone/yenten/blob/master/src/hashdb.cpp
+ - YTN(OLD v2.0.x) https://github.com/conan-equal-newone/yenten/blob/master/src/hashdb.cpp
