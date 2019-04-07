@@ -41,3 +41,4 @@ https://github.com/BitZenyChains/BootStrap/blob/master/releases.ja.md
 #### 未確認:
  - WAVI
  - BSTY
+ - Cryply
